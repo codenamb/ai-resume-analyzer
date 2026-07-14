@@ -1,10 +1,3 @@
-interface Job {
-    title: string;
-    description: string;
-    location: string;
-    requiredSkills: string[];
-}
-
 interface Resume {
     id: string;
     companyName?: string;
@@ -55,4 +48,28 @@ interface Feedback {
             explanation: string;
         }[];
     };
+}
+
+interface PuterUser {
+    [key: string]: unknown;
+}
+
+interface FSItem {
+    [key: string]: unknown;
+}
+
+interface ChatMessage {
+    [key: string]: unknown;
+}
+
+interface PuterChatOptions {
+    [key: string]: unknown;
+}
+
+interface AIResponse {
+    [key: string]: unknown;
+}
+
+interface KVItem {
+    [key: string]: unknown;
 }
